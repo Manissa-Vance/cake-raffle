@@ -1,0 +1,147 @@
+
+/* Set the default font, remove browser spacing, and define the page background. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Style the main page background and default text color. */
+body {
+    background-color: #fff0f5;
+    color: #333;
+    text-align: center;
+}
+
+/* Style the header with a vibrant pink background. */
+header {
+    background-color: #ff4081;
+    color: white;
+    padding: 30px 20px;
+}
+
+/* Style the main heading inside the header. */
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* Style the subtitle inside the header. */
+header p {
+    font-size: 16px;
+}
+
+/* Set the width, spacing, and alignment of the main container. */
+.container {
+    width: 90%;
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+/* Give each section a white background and rounded corners. */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Style the headings inside each section. */
+section h2 {
+    color: #ff4081;
+    margin-bottom: 15px;
+}
+
+/* Style the name input field. */
+input {
+    width: 70%;
+    padding: 12px;
+    border: 2px solid #ff80ab;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+/* Highlight the input field when the user clicks it. */
+input:focus {
+    border-color: #ff4081;
+}
+
+/* Apply the basic style to all buttons. */
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ff4081;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Change the button color when the mouse hovers over it. */
+button:hover {
+    background-color: #e91e63;
+}
+
+/* Add spacing above the participants list. */
+#participantList {
+    list-style: none;
+    margin-top: 15px;
+}
+
+/* Style each participant name in the list. */
+#participantList li {
+    background-color: #fff0f5;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border-left: 4px solid #ff4081;
+}
+
+/* Style the winner display area. */
+#winnerDisplay {
+    background-color: #fff0f5;
+    color: #7c4dff;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    min-height: 65px;
+}
+
+/* Style the draw button with a complementary purple color. */
+#drawButton {
+    background-color: #7c4dff;
+    font-size: 18px;
+    padding: 15px 35px;
+}
+
+/* Change the draw button color when the mouse hovers over it. */
+#drawButton:hover {
+    background-color: #5e35b1;
+}
+
+/* Make the input and buttons fit smaller mobile screens. */
+@media (max-width: 480px) {
+
+    /* Make the input field occupy the full available width. */
+    input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    /* Make buttons easier to tap on mobile devices. */
+    button {
+        width: 100%;
+    }
+
+    /* Reduce the header heading size on smaller screens. */
+    header h1 {
+        font-size: 26px;
+    }
+}
+

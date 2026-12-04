@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Set the character encoding to support special characters and emojis. -->
+    <meta charset="UTF-8">
+
+    <!-- Make the page responsive on mobile devices. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Set the browser tab title. -->
+    <title>Cake Raffle App</title>
+
+    <!-- Connect the external CSS file for styling. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header section containing the application title. -->
+    <header>
+        <h1>🎂 Cake Raffle 🎉</h1>
+        <p>Join the raffle and get a chance to win a delicious cake!</p>
+    </header>
+
+    <!-- Main container holding all raffle sections. -->
+    <main class="container">
+
+        <!-- Entry form section where participants enter their names. -->
+        <section class="entry-section">
+            <h2>Join the Raffle</h2>
+
+            <!-- Input field for entering a participant's name. -->
+            <input
+                type="text"
+                id="nameInput"
+                placeholder="Enter your name..."
+            >
+
+            <!-- Button that adds the entered name to the participant list. -->
+            <button id="addButton">Add Participant</button>
+        </section>
+
+        <!-- Participants section displaying all registered names. -->
+        <section class="participants-section">
+            <h2>👥 Participants</h2>
+
+            <!-- Display the total number of participants. -->
+            <p>Total Participants: <span id="participantCount">0</span></p>
+
+            <!-- JavaScript will add participant names to this list. -->
+            <ul id="participantList"></ul>
+        </section>
+
+        <!-- Winner section displaying the selected winner's name. -->
+        <section class="winner-section">
+            <h2>🏆 Raffle Winner</h2>
+
+            <!-- JavaScript will display the winner's name here. -->
+            <div id="winnerDisplay">
+                The winner will appear here!
+            </div>
+        </section>
+
+        <!-- Draw button section for selecting a random winner. -->
+        <section class="draw-section">
+            <button id="drawButton">🎉 Draw Winner 🎉</button>
+        </section>
+
+    </main>
+
+    <!-- Connect the external JavaScript file for app functionality. -->
+    <script src="script.js"></script>
+
+</body>
+</html>
